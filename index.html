@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr" class="dark" style="color-scheme: dark;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Site de Démo · Table d'exception à Dakar</title>
+    <meta
+      name="description"
+      content="Site de Démo — Cuisine d'auteur et saveurs méditerranéennes au cœur du Plateau, à Dakar. Poussez la porte, découvrez la carte en FCFA et réservez votre table."
+    />
+    <meta name="theme-color" content="#0a0906" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0a0906] text-[#efe6d0] antialiased selection:bg-[#c9a84c]/30 selection:text-[#f2dc9c]">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Site de Démo",
+        "acceptsReservations": true,
+        "servesCuisine": ["Italienne", "Cucina tipica", "Méditerranéenne"],
+        "priceRange": "FCFA",
+        "telephone": "+221778421010",
+        "email": "contact@sitededemo-dakar.sn",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "28 avenue du Président Léopold Sédar Senghor",
+          "addressLocality": "Dakar",
+          "addressRegion": "Plateau",
+          "addressCountry": "SN"
+        }
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
